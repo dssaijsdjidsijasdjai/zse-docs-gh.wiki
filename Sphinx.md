@@ -3,5 +3,5 @@ Link: [https://www.sphinx-doc.org/en/master/usage/quickstart.html](https://www.s
 ## Instalacja
 To narzędzie jest dostępne jako moduł do instalacji z managera pakietów pip przez społeczność Python'a
 `pip isntall sphinx`
-``python3 im pip install sphinx``
+`python3 im pip install sphinx`
 ## Użycie
